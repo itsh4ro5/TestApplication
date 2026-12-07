@@ -1,0 +1,129 @@
+{
+  "title": "SSC CGL Tier-1 Demo Mock Test (10 Questions)",
+  "description": "Bilingual demo test covering Quant, Reasoning, General Awareness, and English — ready to upload to your Telegram Supergroup topic or TestFlow Web UI.",
+  "duration_minutes": 10,
+  "positive_marks": 2.0,
+  "negative_marks": 0.5,
+  "questions": [
+    {
+      "id": "ssc_q1",
+      "section": "General Awareness",
+      "question": "Which Indian state is the **largest producer of coffee** in India?",
+      "question_hi": "भारत में **कॉफी का सबसे बड़ा उत्पादक** राज्य कौन सा है?",
+      "options": ["Kerala", "Tamil Nadu", "Karnataka", "Assam"],
+      "options_hi": ["केरल", "तमिलनाडु", "कर्नाटक", "असम"],
+      "correct_index": 2,
+      "explanation": "**Karnataka** produces over 70% of India's total coffee output (especially in Kodagu/Coorg, Chikmagalur, and Hassan districts).",
+      "explanation_hi": "**कर्नाटक** भारत के कुल कॉफी उत्पादन का 70% से अधिक हिस्सा उत्पादित करता है।",
+      "tag": "Indian Geography"
+    },
+    {
+      "id": "ssc_q2",
+      "section": "General Awareness",
+      "question": "Who was the Chairman of the **Drafting Committee** of the Indian Constitution?",
+      "question_hi": "भारतीय संविधान की **प्रारूप समिति (Drafting Committee)** के अध्यक्ष कौन थे?",
+      "options": ["Dr. Rajendra Prasad", "Dr. B. R. Ambedkar", "Jawaharlal Nehru", "Sardar Vallabhbhai Patel"],
+      "options_hi": ["डॉ. राजेंद्र प्रसाद", "डॉ. बी. आर. अंबेडकर", "जवाहरलाल नेहरू", "सरदार वल्लभभाई पटेल"],
+      "correct_index": 1,
+      "explanation": "**Dr. B. R. Ambedkar** chaired the 7-member Drafting Committee formed on 29 August 1947.",
+      "explanation_hi": "29 अगस्त 1947 को गठित 7-सदस्यीय प्रारूप समिति के अध्यक्ष **डॉ. बी. आर. अंबेडकर** थे।",
+      "tag": "Indian Polity"
+    },
+    {
+      "id": "ssc_q3",
+      "section": "General Awareness",
+      "question": "Which vitamin is also known as **Ascorbic Acid**?",
+      "question_hi": "किस विटामिन को **एस्कॉर्बिक एसिड (Ascorbic Acid)** के नाम से भी जाना जाता है?",
+      "options": ["Vitamin A", "Vitamin B12", "Vitamin C", "Vitamin D"],
+      "options_hi": ["विटामिन A", "विटामिन B12", "विटामिन C", "विटामिन D"],
+      "correct_index": 2,
+      "explanation": "**Vitamin C** is chemically known as Ascorbic Acid; its deficiency causes scurvy.",
+      "explanation_hi": "**विटामिन C** को रासायनिक रूप से एस्कॉर्बिक एसिड कहा जाता है। इसकी कमी से स्कर्वी रोग होता है।",
+      "tag": "General Science"
+    },
+    {
+      "id": "ssc_q4",
+      "section": "Quantitative Aptitude",
+      "question": "If $x - \\frac{1}{x} = 5$, find the value of $x^2 + \\frac{1}{x^2}$.",
+      "question_hi": "यदि $x - \\frac{1}{x} = 5$ है, तो $x^2 + \\frac{1}{x^2}$ का मान ज्ञात कीजिए।",
+      "options": ["23", "25", "27", "29"],
+      "options_hi": ["23", "25", "27", "29"],
+      "correct_index": 2,
+      "explanation": "Squaring both sides: $(x - \\frac{1}{x})^2 = x^2 + \\frac{1}{x^2} - 2 = 25 \\implies x^2 + \\frac{1}{x^2} = 27$.",
+      "explanation_hi": "दोनों पक्षों का वर्ग करने पर: $x^2 + \\frac{1}{x^2} = 5^2 + 2 = 27$।",
+      "tag": "Algebra"
+    },
+    {
+      "id": "ssc_q5",
+      "section": "Quantitative Aptitude",
+      "question": "A shopkeeper sells an item at **₹720** after giving a **20% discount** on the marked price. What is the marked price?",
+      "question_hi": "एक दुकानदार अंकित मूल्य पर **20% की छूट** देकर एक वस्तु को **₹720** में बेचता है। वस्तु का अंकित मूल्य क्या है?",
+      "options": ["₹840", "₹864", "₹900", "₹960"],
+      "options_hi": ["₹840", "₹864", "₹900", "₹960"],
+      "correct_index": 2,
+      "explanation": "Selling price is $80\\%$ of Marked Price: $\\text{MP} = \\frac{720 \\times 100}{80} = ₹900$.",
+      "explanation_hi": "विक्रय मूल्य अंकित मूल्य का $80\\%$ है: $\\text{MP} = \\frac{720 \\times 100}{80} = ₹900$।",
+      "tag": "Profit Loss & Discount"
+    },
+    {
+      "id": "ssc_q6",
+      "section": "Quantitative Aptitude",
+      "question": "Two trains of lengths $120\\text{ m}$ and $180\\text{ m}$ run in opposite directions at $54\\text{ km/h}$ and $36\\text{ km/h}$. How long will they take to cross each other completely?",
+      "question_hi": "$120\\text{ मी}$ और $180\\text{ मी}$ लंबी दो ट्रेनें विपरीत दिशाओं में क्रमशः $54\\text{ किमी/घंटा}$ और $36\\text{ किमी/घंटा}$ की गति से चल रही हैं। वे एक-दूसरे को कितने समय में पार करेंगी?",
+      "options": ["10 seconds", "12 seconds", "15 seconds", "18 seconds"],
+      "options_hi": ["10 सेकंड", "12 सेकंड", "15 सेकंड", "18 सेकंड"],
+      "correct_index": 1,
+      "explanation": "Total distance $= 120 + 180 = 300\\text{ m}$. Relative speed $= (54 + 36) \\times \\frac{5}{18} = 25\\text{ m/s}$. Time $= \\frac{300}{25} = 12\\text{ s}$.",
+      "explanation_hi": "कुल दूरी $= 300\\text{ मी}$, सापेक्ष चाल $= 90 \\times \\frac{5}{18} = 25\\text{ मी/से}$। समय $= \\frac{300}{25} = 12\\text{ सेकंड}$।",
+      "tag": "Time Speed Distance"
+    },
+    {
+      "id": "ssc_q7",
+      "section": "General Intelligence",
+      "question": "Find the missing number in the series: `4, 9, 19, 39, 79, ?`",
+      "question_hi": "दी गई श्रृंखला में लुप्त संख्या ज्ञात कीजिए: `4, 9, 19, 39, 79, ?`",
+      "options": ["149", "155", "159", "169"],
+      "options_hi": ["149", "155", "159", "169"],
+      "correct_index": 2,
+      "explanation": "Pattern: $\\times 2 + 1$. Thus $79 \\times 2 + 1 = 159$.",
+      "explanation_hi": "नियम: $\\times 2 + 1$। अतः $79 \\times 2 + 1 = 159$।",
+      "tag": "Number Series"
+    },
+    {
+      "id": "ssc_q8",
+      "section": "General Intelligence",
+      "question": "If in a certain code `BOOK` is written as `CPPL`, how is `TEST` written in that code?",
+      "question_hi": "यदि किसी कूट भाषा में `BOOK` को `CPPL` लिखा जाता है, तो `TEST` को उसी भाषा में कैसे लिखा जाएगा?",
+      "options": ["UFTU", "UFSU", "UFUV", "TFST"],
+      "options_hi": ["UFTU", "UFSU", "UFUV", "TFST"],
+      "correct_index": 0,
+      "explanation": "Each letter shifts forward by `+1`: T→U, E→F, S→T, T→U → `UFTU`.",
+      "explanation_hi": "प्रत्येक अक्षर `+1` आगे बढ़ता है: T→U, E→F, S→T, T→U = `UFTU`।",
+      "tag": "Coding-Decoding"
+    },
+    {
+      "id": "ssc_q9",
+      "section": "English Comprehension",
+      "question": "Select the most appropriate **synonym** of the word **PRUDENT**:",
+      "question_hi": "**PRUDENT** शब्द का सबसे उपयुक्त समानार्थी (Synonym) चुनिए:",
+      "options": ["Reckless", "Wise", "Hasty", "Careless"],
+      "options_hi": ["Reckless", "Wise", "Hasty", "Careless"],
+      "correct_index": 1,
+      "explanation": "**Prudent** means acting with or showing care and thought for the future (**Wise** / cautious).",
+      "explanation_hi": "**Prudent** का अर्थ बुद्धिमान/विवेकशील होता है, अतः सही उत्तर **Wise** है।",
+      "tag": "Vocabulary"
+    },
+    {
+      "id": "ssc_q10",
+      "section": "English Comprehension",
+      "question": "Select the correct meaning of the idiom: **\"To burn the midnight oil\"**",
+      "question_hi": "मुहावरे **\"To burn the midnight oil\"** का सही अर्थ चुनिए:",
+      "options": ["To waste money", "To work or study late into the night", "To start a quarrel", "To give up easily"],
+      "options_hi": ["पैसे बर्बाद करना", "देर रात तक मेहनत या पढ़ाई करना", "झगड़ा शुरू करना", "जल्दी हार मान लेना"],
+      "correct_index": 1,
+      "explanation": "\"To burn the midnight oil\" means to stay up late working or studying hard.",
+      "explanation_hi": "\"To burn the midnight oil\" का अर्थ देर रात तक पढ़ाई या मेहनत करना है।",
+      "tag": "Idioms & Phrases"
+    }
+  ]
+}
